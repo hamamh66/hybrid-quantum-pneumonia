@@ -1,0 +1,68 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+.conda/
+conda-env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Data files (do not track raw data)
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.json
+*.pkl
+
+# Results and figures (optional: keep only selected ones)
+results/
+figures/
+
+# Temporary files
+tmp/
+temp/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# PyTorch / ML artifacts
+*.pt
+*.pth
+*.ckpt
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.toc
+*.out
+*.lof
+*.lot
+
+# Google Colab / notebooks outputs
+*.zip
